@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CNC PulseTwin v2.0</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0b1220;color:#fff;padding:16px}
+.header{display:flex;justify-content:space-between;align-items:center}
+.badge{background:#22c55e;color:#000;padding:6px 12px;border-radius:20px;font-weight:700;font-size:13px}
+h1{font-size:26px;margin:6px 0 2px} p{color:#94a3b8;font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.card{background:#162033;border:1px solid #26344f;border-radius:14px;padding:16px}
+.card h3{color:#94a3b8;font-size:13px}.card b{font-size:28px}
+.green{color:#22c55e}.orange{color:#f59e0b}.blue{color:#38bdf8}
+.full{grid-column:1/-1}
+button{width:100%;padding:14px;border:0;border-radius:12px;background:#2563eb;color:#fff;font-size:16px;font-weight:700;margin-top:14px;cursor:pointer}
+.bar{height:10px;background:#26344f;border-radius:20px;margin-top:10px;overflow:hidden}
+.fill{height:100%;background:#22c55e;width:72%}
+table{width:100%;margin-top:10px;border-collapse:collapse;font-size:14px}
+td{padding:8px 0;border-bottom:1px solid #26344f} td:last-child{text-align:right}
+</style>
+</head>
+<body>
+<div class="header"><div><h1>CNC PulseTwin v2.0</h1><p>Digital Twin • Real-time Machine Health</p></div><div class="badge">● LIVE</div></div>
+<div class="grid">
+<div class="card"><h3>SPINDLE SPEED</h3><b>12,450 <span style="font-size:14px">RPM</span></b><div class="bar"><div class="fill"></div></div></div>
+<div class="card"><h3>MACHINE STATUS</h3><b class="green">RUNNING</b><p style="margin-top:6px">Job: Bracket - AL 6061</p></div>
+<div class="card"><h3>TEMPERATURE</h3><b class="orange">58.4°C</b><p>Spindle • Normal</p></div>
+<div class="card"><h3>VIBRATION</h3><b class="blue">1.8 mm/s</b><p>Healthy Range</p></div>
+<div class="card full"><h3>LIVE TELEMETRY</h3><table>
+<tr><td>Tool</td><td>End Mill Ø 10mm</td></tr>
+<tr><td>Feed Rate</td><td>1,850 mm/min</td></tr>
+<tr><td>Tool Life</td><td>72% Remaining</td></tr>
+<tr><td>Predicted Failure</td><td>No Risk - Next 48 hrs</td></tr>
+<tr><td>OEE</td><td>86.4%</td></tr>
+</table></div>
+</div>
+<button onclick="alert('Simulation: Tool wear detected - Maintenance scheduled in 12 hrs')">Run AI Health Check</button>
+<p style="text-align:center;margin-top:12px;font-size:12px">Built for Hackathon • CNC PulseTwin v2.0 • Free on GitHub Pages</p>
+<script>setInterval(()=>{document.querySelectorAll('b')[0].innerHTML=Math.floor(12000+Math.random()*800)+' <span style="font-size:14px">RPM</span>'},2000)</script>
+</body>
+</html>
