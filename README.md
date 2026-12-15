@@ -2,7 +2,7 @@
 
 **AWS Industrial Digital Twin • Edge-to-Cloud Predictive Maintenance**
 
-🔵 **Live Demo (100% Free on GitHub Pages):** https://sirigowriku-6.github.io/CNC-PulseTwin-v2.0/
+🔵 **Live Demo (100% Free on GitHub Pages):** https://sirigowriku6-ui.github.io/CNC-PulseTwin-v2.0/
 
 **Same UI as AWS Amplify Version**
 
